@@ -15,7 +15,7 @@ Catalog Service: [<CATALOG-REPOSITORY-LINK>](https://github.com/c0nor-S/CI-CD-Ca
 
 ## Lab 7 - Docker
 
-![Catalog and Order Docker images](images/docker-images.png)
+![Catalog and Order Docker images](images/docker-image.png)
 
 Product I got back after compose down/up: ID 1, name apple.
 
