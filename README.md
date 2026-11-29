@@ -13,6 +13,17 @@ Related Repository
 
 Catalog Service: [<CATALOG-REPOSITORY-LINK>](https://github.com/c0nor-S/CI-CD-CatalogService)
 
+- BRANCHES
+Lab 1 - Branch : Lab1-Service-Boundaries
+Lab 2 - Branch : Lab2-JPA-H2A
+Lab 3 - Branch : Lab3-OpenFeign-Config
+Lab 4 - Branch : Lab4-SQL-Fiddle
+Lab 7 - Branch : Lab7-Docker
+
+SQL & Normalisation
+- Final db<>fiddle session: https://dbfiddle.uk/T7P385bU
+This Fiddle Contains The Completed SQL Queries And The Written Answers As SQL Comments.
+
 ## Lab 7 - Docker
 
 ![Catalog and Order Docker images](images/docker-image.png)
